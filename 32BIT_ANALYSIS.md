@@ -55,6 +55,18 @@ docker run --rm --platform linux/386 --entrypoint /bin/bash \
 | System 11 | Ryzen R1505G | **32-bit** | 192.94 | 685.69 | 3.6x | **0% / 0%** |
 | System 12 | Celeron J4025 | **64-bit** | **642.11** | **1,230.64** | 1.9x | - |
 | System 12 | Celeron J4025 | **32-bit** | 238.93 | 461.86 | 1.9x | **-63% / -62%** |
+| System 13 | Celeron J1800 | **64-bit** | **153.20** | **163.05** | 1.1x | - |
+| System 13 | Celeron J1800 | **32-bit** | 91.92 | 143.71 | 1.6x | **-40% / -12%** |
+| System 16 | i5-8250U | **64-bit** | **436.43** | **2,951.56** | 6.8x | - |
+| System 16 | i5-8250U | **32-bit** | 249.15 | 1,691.99 | 6.8x | **-43% / -43%** |
+| System 18 | Celeron J3355 | **64-bit** | **467.41** | **836.37** | 1.8x | - |
+| System 18 | Celeron J3355 | **32-bit** | 186.61 | 328.84 | 1.8x | **-60% / -61%** |
+| System 19 | Celeron J4105 | **64-bit** | **213.51** | **822.24** | 3.9x | - |
+| System 19 | Celeron J4105 | **32-bit** | 213.45 | 822.10 | 3.9x | **0% / 0%** |
+| System 20 | i5-6500 | **64-bit** | **421.55** | **1,653.10** | 3.9x | - |
+| System 20 | i5-6500 | **32-bit** | 240.31 | 941.19 | 3.9x | **-43% / -43%** |
+| System 22 | Pentium J5005 | **64-bit** | **613.56** | **2,306.69** | 3.8x | - |
+| System 22 | Pentium J5005 | **32-bit** | 231.39 | 894.41 | 3.9x | **-62% / -61%** |
 
 ---
 
@@ -78,6 +90,10 @@ docker run --rm --platform linux/386 --entrypoint /bin/bash \
 | System 11 | Ryzen R1505G | **32-bit** | 4,313 | 7,168 | 1.7x | **+1% / 0%** |
 | System 12 | Celeron J4025 | **64-bit** | **5,939** | **9,188** | 1.5x | - |
 | System 12 | Celeron J4025 | **32-bit** | 2,950 | 3,821 | 1.3x | **-50% / -58%** |
+| System 20 | i5-6500 | **64-bit** | **2,504** | **3,029** | 1.2x | - |
+| System 20 | i5-6500 | **32-bit** | 2,506 | 3,029 | 1.2x | **0% / 0%** |
+| System 22 | Pentium J5005 | **64-bit** | **4,145** | **N/A** | N/A | - |
+| System 22 | Pentium J5005 | **32-bit** | 5,305 | N/A | N/A | **+28% / N/A** |
 
 ---
 
@@ -90,21 +106,29 @@ RPi 5 (ARM)    ████████████████████▌ -
 i5-13600       ████████████████████ -75% single / -68% multi
 Pentium N6005  ████████████████▌    -65% single / -65% multi
 Celeron J4025  ████████████████▌    -63% single / -62% multi
+Pentium J5005  ████████████████     -62% single / -61% multi
+Celeron J3355  ███████████████▌     -60% single / -61% multi
+i5-8250U       ███████████          -43% single / -43% multi
 i3-8100T       ███████████          -43% single / -43% multi
+i5-6500        ███████████          -43% single / -43% multi
+Celeron J1800  ██████████           -40% single / -12% multi
 Celeron 1007U  ████████             -32% single / -33% multi
+Celeron J4105  ░                    0% single / 0% multi ⭐
 Ryzen R1505G   ░                    0% single / 0% multi ⭐
 ```
 
-### Memory Read Performance Loss (64-bit → 32-bit)
+### Memory Performance Loss (64-bit → 32-bit)
 ```
-RPi 5 (ARM)    ███████████████████████████ -89% read 🔥🔥
-RK3588S (ARM)  ████████████████████████▌ -79% read 🔥
-Pentium N6005  ████████████████████▌    -62% read
-i5-13600       ████████████████████████ -60% read
-Celeron J4025  ███████████████████      -58% read
-i3-8100T       ███████████████████      -58% read
-Celeron 1007U  ███████████████████      -58% read
-Ryzen R1505G   ░                        0% read ⭐
+RPi 5 (ARM)    ███████████████████████████ -82% write / -89% read 🔥🔥
+RK3588S (ARM)  ████████████████████████▌ -69% write / -79% read 🔥
+Pentium N6005  ████████████████████▌    -35% write / -62% read
+i5-13600       ████████████████████████ -14% write / -60% read
+Celeron J4025  ███████████████████      -50% write / -58% read
+i3-8100T       ███████████████████      -14% write / -58% read
+Celeron 1007U  ███████████████████      -44% write / -58% read
+Pentium J5005  ░                        +28% write (faster!) ⭐
+i5-6500        ░                        0% write / 0% read ⭐
+Ryzen R1505G   ░                        +1% write / 0% read ⭐
 ```
 
 ---
@@ -122,9 +146,14 @@ Ryzen R1505G   ░                        0% read ⭐
 - **Celeron 1007U** (2012): -32% CPU loss.
 - **Conclusion**: Newer Intel CPUs lose more performance in 32-bit mode because they rely on 64-bit specific extensions (like AVX2) and have architectures (hybrid cores, more registers) optimized for 64-bit operation.
 
-### 3. AMD Ryzen Shows ZERO Performance Loss
-- The **AMD Ryzen R1505G** (Zen+, 2019) is the only processor tested that shows **0% CPU and memory performance loss** in 32-bit mode.
-- **Verdict**: This makes AMD's Zen-based embedded processors the ideal choice for running legacy 32-bit applications at full speed without any performance compromise.
+### 3. Three Processors Show Perfect or Better 32-bit Performance
+- **CPU Champions (0% loss)**: **AMD Ryzen R1505G** (Zen+, 2019) and **Intel Celeron J4105** (Gemini Lake, 2017) show **0% CPU performance loss** in 32-bit mode.
+- **Memory Champions**: Three processors excel at 32-bit memory:
+  - **i5-6500** (Skylake, 2015): 0% memory loss (write and read)
+  - **R1505G** (Zen+, 2019): +1% write, 0% read
+  - **Pentium J5005** (Gemini Lake, 2017): **+28% faster write** in 32-bit! 🔥
+- **J5005 anomaly**: 32-bit memory write is 28% faster than 64-bit (4,145 → 5,305 MiB/s), possibly due to 32-bit optimization in memory controller or cache behavior.
+- **Verdict**: AMD Zen+, Intel Gemini Lake, and Intel Skylake architectures excel at 32-bit compatibility.
 
 ### 4. Legacy CPUs Handle 32-bit Better
 - The **Celeron 1007U** (Ivy Bridge, 2012) shows the second-smallest performance loss (-32%) because it was designed when 32-bit was still a mainstream operating mode.
@@ -136,7 +165,10 @@ Ryzen R1505G   ░                        0% read ⭐
   - High-performance, modern Intel CPUs (i5-13600).
 
 - **✅ PERFECT for 32-bit**:
-  - **AMD Ryzen Embedded (R1505G)** is the undisputed champion for 32-bit compatibility, offering identical performance to 64-bit.
+  - **AMD Ryzen Embedded (R1505G)** - Undisputed champion with 0% CPU, +1% memory write.
+  - **Intel Celeron J4105** - Perfect CPU compatibility (0% loss).
+  - **Intel Pentium Silver J5005** - 32-bit memory 28% faster than 64-bit!
+  - **Intel Core i5-6500** - 0% memory loss despite 43% CPU penalty.
 
 - **✅ ACCEPTABLE for 32-bit**:
   - Legacy Intel hardware (Celeron 1007U).
