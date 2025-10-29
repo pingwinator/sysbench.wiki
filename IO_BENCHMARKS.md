@@ -1,6 +1,6 @@
 # I/O Benchmark Results
 
-[Back to Index](./README.md) | [Summary](SUMMARY)
+[Back to Index](Benchmark-Index) | [Summary](SUMMARY)
 
 This document is intended to detail I/O performance benchmarks.
 
@@ -37,4 +37,4 @@ The only data point available is for **System 21 (Fujitsu ESPRIMO Q920)**:
 A full comparison across all systems will be added in a future update.
 
 ---
-[Back to Index](./README.md) | [Summary](SUMMARY)
+[Back to Index](Benchmark-Index) | [Summary](SUMMARY)

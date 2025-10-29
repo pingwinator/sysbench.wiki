@@ -1,6 +1,6 @@
 # Memory Benchmark Results
 
-[Back to Index](./README.md) | [Summary](SUMMARY)
+[Back to Index](Benchmark-Index) | [Summary](SUMMARY)
 
 This document details the memory performance benchmarks, including read and write throughput, across all 22 systems.
 
@@ -129,4 +129,4 @@ RPi Zero W     ░                         52 MiB/s (0.05%)
 5.  **System Balance is Key**: The Raspberry Pi 4 has the most balanced memory subsystem with a 1.1x Read/Write ratio, indicating an efficient, simple design. In contrast, high-performance systems are heavily optimized for read operations.
 
 ---
-[Back to Index](./README.md) | [Summary](SUMMARY)
+[Back to Index](Benchmark-Index) | [Summary](SUMMARY)

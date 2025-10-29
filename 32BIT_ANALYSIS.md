@@ -1,6 +1,6 @@
 # 32-bit vs. 64-bit Performance Analysis
 
-[Back to Index](./README.md) | [Summary](SUMMARY)
+[Back to Index](Benchmark-Index) | [Summary](SUMMARY)
 
 This document provides a detailed analysis of the performance impact of running 32-bit containers on 64-bit host systems.
 
@@ -143,4 +143,4 @@ Ryzen R1505G   ░                        0% read ⭐
   - Budget x86 systems where performance is not critical.
 
 ---
-[Back to Index](./README.md) | [Summary](SUMMARY)
+[Back to Index](Benchmark-Index) | [Summary](SUMMARY)

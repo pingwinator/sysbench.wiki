@@ -1,6 +1,6 @@
 # Benchmark Summary & Key Findings
 
-[Back to Index](./README.md)
+[Back to Index](Benchmark-Index)
 
 This document provides a high-level summary of the benchmark results, including top-performing systems, key insights, and overall rankings.
 
@@ -119,4 +119,4 @@ M1 (Docker)    ████                  19,804 MiB/s
 ```
 
 ---
-[Back to Index](./README.md)
+[Back to Index](Benchmark-Index)

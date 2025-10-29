@@ -1,6 +1,6 @@
 # CPU Benchmark Results
 
-[Back to Index](./README.md) | [Summary](SUMMARY)
+[Back to Index](Benchmark-Index) | [Summary](SUMMARY)
 
 This document details the CPU performance benchmarks, including single-threaded and multi-threaded tests, across all 22 systems.
 
@@ -164,4 +164,4 @@ The big.LITTLE architecture loses efficiency due to different core performance (
 Hybrid architecture (6 P-cores + 8 E-cores) and high L3 cache contention reduce efficiency.
 
 ---
-[Back to Index](./README.md) | [Summary](SUMMARY)
+[Back to Index](Benchmark-Index) | [Summary](SUMMARY)
