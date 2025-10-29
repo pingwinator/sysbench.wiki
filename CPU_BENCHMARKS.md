@@ -2,7 +2,7 @@
 
 [Back to Index](./README.md) | [Summary](SUMMARY)
 
-This document details the CPU performance benchmarks, including single-threaded and multi-threaded tests, across all 21 systems.
+This document details the CPU performance benchmarks, including single-threaded and multi-threaded tests, across all 22 systems.
 
 ---
 
@@ -25,6 +25,7 @@ docker run --rm pingwinator/sysbench:latest
 | System 2 | Rockchip RK3588S | 979.66 | 1.02 ms | 60% |
 | System 3 | Intel Pentium N6005 | 775.24 | 1.29 ms | 47% |
 | System 12 | Intel Celeron J4025 | 642.11 | 1.56 ms | 39% |
+| System 22 | Intel Pentium J5005 | 613.56 | 1.63 ms | 37% |
 | System 8 | Cortex-A72 (RPi 4) | 575.31 | 1.74 ms | 35% |
 | System 18 | Intel Celeron J3355 | 467.41 | 2.13 ms | 28% |
 | System 16 | Intel Core i5-8250U | 436.43 | 2.29 ms | 27% |
@@ -50,6 +51,7 @@ RPi 5 (A76)    ████████████▌        1,013 evt/s (62%)
 RK3588S        ████████████         980 evt/s   (60%)
 Pentium N6005  █████████            775 evt/s   (47%)
 Celeron J4025  ████████             642 evt/s   (39%)
+Pentium J5005  ████████             614 evt/s   (37%)
 RPi 4 (A72)    ███████              575 evt/s   (35%)
 Celeron J3355  ██████               467 evt/s   (28%)
 i5-8250U       ██████               436 evt/s   (27%)
@@ -92,6 +94,7 @@ docker run --rm --entrypoint /usr/bin/sysbench pingwinator/sysbench:latest \
 | System 10 | Cortex-A76 (RPi 5) | 4 | 1,013.19 | **3,957.99** | 3.9x | 98% |
 | System 3 | Intel Pentium N6005 | 4 | 775.24 | **3,077.02** | 4.0x | 99% |
 | System 16 | Intel Core i5-8250U | 8 | 436.43 | **2,951.56** | 6.8x | 85% |
+| System 22 | Intel Pentium J5005 | 4 | 613.56 | **2,306.69** | 3.8x | 94% |
 | System 8 | Cortex-A72 (RPi 4) | 4 | 575.31 | **2,078.67** | 3.6x | 90% |
 | System 16 (WSL) | Intel Core i5-8250U (WSL2) | 8 | 222.11 | **1,379.15** | 6.2x | 78% |
 | System 20 | Intel Core i5-6500 | 4 | 421.55 | **1,653.10** | 3.9x | 98% |
@@ -116,6 +119,7 @@ RK3588S        ██████               5,274 evt/s  (29%)
 RPi 5 (A76)    ████                 3,958 evt/s  (22%)
 Pentium N6005  ████                 3,077 evt/s  (17%)
 i5-8250U       ███                  2,952 evt/s  (16%)
+Pentium J5005  ███                  2,307 evt/s  (13%)
 RPi 4 (A72)    ███                  2,079 evt/s  (11%)
 i3-8100T       ██                   1,590 evt/s  (9%)
 Celeron J3355  █                    836 evt/s    (5%)

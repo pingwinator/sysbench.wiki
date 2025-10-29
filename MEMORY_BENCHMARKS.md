@@ -2,7 +2,7 @@
 
 [Back to Index](./README.md) | [Summary](SUMMARY)
 
-This document details the memory performance benchmarks, including read and write throughput, across all 21 systems.
+This document details the memory performance benchmarks, including read and write throughput, across all 22 systems.
 
 ---
 
@@ -34,6 +34,7 @@ docker run --rm --entrypoint /usr/bin/sysbench pingwinator/sysbench:latest \
 | **System 8** | Cortex-A72 (RPi 4) | 4 GB | LPDDR4 | **6,313** | **7,177** | 1.1x |
 | **System 12** | Intel Celeron J4025 | 10 GB | DDR4-2666 | **7,011** | **12,548** | 1.8x |
 | **System 11** | AMD Ryzen R1505G | 6 GB | DDR4-2400 | **4,249** | **7,140** | 1.7x |
+| **System 22** | Intel Pentium J5005 | 16 GB | DDR4-2400 | **4,145** | **N/A** | N/A |
 | **System 9** | Cortex-A53 (RPi 3) | 1 GB | LPDDR2 | **3,354** | **4,026** | 1.2x |
 | **System 18** | Intel Celeron J3355 | 6 GB | DDR3L | **3,551** | **5,441** | 1.5x |
 | **System 5** | Intel Celeron 1007U | 8 GB | DDR3-1600 | **3,145** | **5,148** | 1.6x |
@@ -56,6 +57,7 @@ Celeron J4025  ████████              7,011 MiB/s (38%)
 M1 (Docker)    ███████▌              6,682 MiB/s (36%)
 RPi 4 (A72)    ███████               6,313 MiB/s (34%)
 Ryzen R1505G   █████                 4,249 MiB/s (23%)
+Pentium J5005  ████▌                 4,145 MiB/s (22%)
 Celeron J3355  ████                  3,551 MiB/s (19%)
 RPi 3 (A53)    ████                  3,354 MiB/s (18%)
 Celeron 1007U  ████                  3,145 MiB/s (17%)

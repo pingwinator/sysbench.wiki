@@ -1,6 +1,6 @@
 # Sysbench Multi-Architecture Benchmark Results
 
-This document contains comprehensive benchmark results for the `pingwinator/sysbench:latest` Docker image tested across twenty-one different systems spanning five architectures: x86_64, ARM64, ARMv6, and RISC-V 64-bit.
+This document contains comprehensive benchmark results for the `pingwinator/sysbench:latest` Docker image tested across 22 different systems spanning five architectures: x86_64, ARM64, ARMv6, and RISC-V 64-bit.
 
 All tests were conducted on real hardware running various operating systems. See [Test Methodology](#test-methodology) for more details.
 
@@ -40,6 +40,7 @@ All tests were conducted on real hardware running various operating systems. See
 | **System 19** | Fustro S740 | Intel Celeron J4105 (Gemini Lake) | x86_64 | 4/4 | 2500 MHz | L2: 4 MB | 8 GB | DDR4-2400 |
 | **System 20** | ASUS Z170I PRO GAMING | Intel Core i5-6500 (Skylake) | x86_64 | 4/4 | 3600 MHz | L3: 6 MB | 16 GB | DDR4 (dual-channel) |
 | **System 21** | Fujitsu ESPRIMO Q920 | Intel Core i5-4590T (Haswell) | x86_64 | 4/4 | 3000 MHz | L3: 6 MB | 14 GB | DDR3 |
+| **System 22** | Fujitsu FUTRO S940 | Intel Pentium Silver J5005 (Gemini Lake) | x86_64 | 4/4 | 2800 MHz | L2: 4 MB | 16 GB | DDR4-2400 |
 
 ---
 
@@ -115,6 +116,7 @@ Click on a system below for a detailed performance analysis, including CPU, memo
 - [System 19: Intel Celeron J4105](./systems/system-19-celeron-j4105.md)
 - [System 20: Intel Core i5-6500](./systems/system-20-i5-6500.md)
 - [System 21: Intel Core i5-4590T](./systems/system-21-i5-4590t.md)
+- [System 22: Intel Pentium Silver J5005](./systems/system-22-pentium-j5005.md)
 
 ### ARM64 Systems
 - [System 2: Rockchip RK3588S](./systems/system-02-rk3588s.md)
