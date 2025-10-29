@@ -10,15 +10,16 @@ Welcome to the comprehensive benchmark results for the `pingwinator/sysbench:lat
 - **[Memory Benchmarks](MEMORY_BENCHMARKS)** - Memory type comparison and performance
 - **[I/O Benchmarks](IO_BENCHMARKS)** - Storage performance results
 - **[32-bit Analysis](32BIT_ANALYSIS)** - 32-bit vs 64-bit performance comparison
+- **[Testing Guide](Testing-Guide)** - How to test and collect benchmark results
 
 ## 🖥️ Tested Systems
 
 This benchmark suite includes **21 different systems** across **6 architectures**:
 
-- **13 x86_64 systems** - Intel 13th/8th/6th/4th Gen, Pentium, Celeron, AMD Ryzen & G-series
-- **6 ARM64 systems** - Apple M1/M1 Pro, Rockchip RK3588S, Raspberry Pi 5/4/3
-- **1 ARMv6 system** - Raspberry Pi Zero W
-- **1 RISC-V system** - SiFive U74-MC (VisionFive 2)
+- **x86_64 systems** - Intel 13th/8th/6th/4th Gen, Pentium, Celeron, AMD Ryzen & G-series
+- **ARM64 systems** - Apple M1/M1 Pro, Rockchip RK3588S, Raspberry Pi 5/4/3
+- **ARMv6 systems** - Raspberry Pi Zero W
+- **RISC-V systems** - SiFive U74-MC (VisionFive 2)
 
 ### By Architecture
 
@@ -66,4 +67,4 @@ All benchmarks were conducted using Docker containers on real hardware (not emul
 **Test Date:** October 2025
 **Docker Image:** `pingwinator/sysbench:latest`
 
-For usage instructions and to run these tests yourself, see the [main repository README](https://github.com/pingwinator/sysbench).
+For testing instructions and Docker image usage, see the [Testing Guide](Testing-Guide) or [main repository](https://github.com/pingwinator/sysbench).
