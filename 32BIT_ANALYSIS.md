@@ -67,6 +67,8 @@ docker run --rm --platform linux/386 --entrypoint /bin/bash \
 | System 20 | i5-6500 | **32-bit** | 240.31 | 941.19 | 3.9x | **-43% / -43%** |
 | System 22 | Pentium J5005 | **64-bit** | **613.56** | **2,306.69** | 3.8x | - |
 | System 22 | Pentium J5005 | **32-bit** | 231.39 | 894.41 | 3.9x | **-62% / -61%** |
+| System 23 | i7-2635QM | **64-bit** | **313.23** | **1,832.44** | 5.9x | - |
+| System 23 | i7-2635QM | **32-bit** | 206.14 | 1,147.22 | 5.6x | **-34% / -37%** |
 
 ---
 
@@ -94,6 +96,8 @@ docker run --rm --platform linux/386 --entrypoint /bin/bash \
 | System 20 | i5-6500 | **32-bit** | 2,506 | 3,029 | 1.2x | **0% / 0%** |
 | System 22 | Pentium J5005 | **64-bit** | **4,145** | **N/A** | N/A | - |
 | System 22 | Pentium J5005 | **32-bit** | 5,305 | N/A | N/A | **+28% / N/A** |
+| System 23 | i7-2635QM | **64-bit** | **12,418** | **22,717** | 1.8x | - |
+| System 23 | i7-2635QM | **32-bit** | 8,090 | 10,938 | 1.4x | **-35% / -52%** |
 
 ---
 
@@ -112,6 +116,7 @@ i5-8250U       ███████████          -43% single / -43% mul
 i3-8100T       ███████████          -43% single / -43% multi
 i5-6500        ███████████          -43% single / -43% multi
 Celeron J1800  ██████████           -40% single / -12% multi
+i7-2635QM      ████████▌            -34% single / -37% multi
 Celeron 1007U  ████████             -32% single / -33% multi
 Celeron J4105  ░                    0% single / 0% multi ⭐
 Ryzen R1505G   ░                    0% single / 0% multi ⭐
@@ -125,6 +130,7 @@ Pentium N6005  ████████████████████▌  
 i5-13600       ████████████████████████ -14% write / -60% read
 Celeron J4025  ███████████████████      -50% write / -58% read
 i3-8100T       ███████████████████      -14% write / -58% read
+i7-2635QM      ████████████████████▌    -35% write / -52% read
 Celeron 1007U  ███████████████████      -44% write / -58% read
 Pentium J5005  ░                        +28% write (faster!) ⭐
 i5-6500        ░                        0% write / 0% read ⭐
