@@ -14,7 +14,7 @@ Welcome to the comprehensive benchmark results for the `pingwinator/sysbench:lat
 
 ## 🖥️ Tested Systems
 
-This benchmark suite includes **23 different systems** across **6 architectures**:
+This benchmark suite includes **24 different systems** across **6 architectures**:
 
 - **x86_64 systems** - Intel 13th/8th/6th/4th Gen, Pentium, Celeron, AMD Ryzen & G-series
 - **ARM64 systems** - Apple M1/M1 Pro, Rockchip RK3588S, Raspberry Pi 5/4/3
@@ -39,6 +39,7 @@ This benchmark suite includes **23 different systems** across **6 architectures*
 - [System 21: Intel Core i5-4590T](systems/system-21-i5-4590t)
 - [System 22: Intel Pentium Silver J5005](systems/system-22-pentium-j5005)
 - [System 23: Intel Core i7-2635QM](systems/system-23-i7-2635qm)
+- [System 24: Intel Core i7-7700HQ](systems/system-24-i7-7700hq)
 
 #### ARM64 Systems
 - [System 2: Rockchip RK3588S](systems/system-02-rk3588s)

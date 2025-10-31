@@ -1,6 +1,6 @@
 # Sysbench Multi-Architecture Benchmark Results
 
-This document contains comprehensive benchmark results for the `pingwinator/sysbench:latest` Docker image tested across 23 different systems spanning five architectures: x86_64, ARM64, ARMv6, and RISC-V 64-bit.
+This document contains comprehensive benchmark results for the `pingwinator/sysbench:latest` Docker image tested across 24 different systems spanning five architectures: x86_64, ARM64, ARMv6, and RISC-V 64-bit.
 
 All tests were conducted on real hardware running various operating systems. See [Test Methodology](#test-methodology) for more details.
 
@@ -42,6 +42,7 @@ All tests were conducted on real hardware running various operating systems. See
 | **System 21** | Fujitsu ESPRIMO Q920 | Intel Core i5-4590T (Haswell) | x86_64 | 4/4 | 3000 MHz | L3: 6 MB | 14 GB | DDR3 |
 | **System 22** | Fujitsu FUTRO S940 | Intel Pentium Silver J5005 (Gemini Lake) | x86_64 | 4/4 | 2800 MHz | L2: 4 MB | 16 GB | DDR4-2400 |
 | **System 23** | Apple Mac mini Server (Mid 2011) | Intel Core i7-2635QM (Sandy Bridge) | x86_64 | 4/8 | 2900 MHz | L3: 6 MB | 8 GB | DDR3-1600 |
+| **System 24** | Apple MacBook Pro 15" (Mid 2017) | Intel Core i7-7700HQ (Kaby Lake) | x86_64 | 4/8 | 3800 MHz | L3: 6 MB | 16 GB | DDR4-2133 |
 
 ---
 
@@ -119,6 +120,7 @@ Click on a system below for a detailed performance analysis, including CPU, memo
 - [System 21: Intel Core i5-4590T](./systems/system-21-i5-4590t.md)
 - [System 22: Intel Pentium Silver J5005](./systems/system-22-pentium-j5005.md)
 - [System 23: Intel Core i7-2635QM](./systems/system-23-i7-2635qm.md)
+- [System 24: Intel Core i7-7700HQ](./systems/system-24-i7-7700hq.md)
 
 ### ARM64 Systems
 - [System 2: Rockchip RK3588S](./systems/system-02-rk3588s.md)
