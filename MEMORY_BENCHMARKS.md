@@ -2,7 +2,7 @@
 
 [Back to Index](Benchmark-Index) | [Summary](SUMMARY)
 
-This document details the memory performance benchmarks, including read and write throughput, across all 24 systems.
+This document details the memory performance benchmarks, including read and write throughput, across all 25 systems.
 
 ---
 
@@ -25,6 +25,7 @@ docker run --rm --entrypoint /usr/bin/sysbench pingwinator/sysbench:latest \
 |--------|-----------|-----|-------------|---------------|--------------|------------------|
 | **System 1** | Intel Core i5-13600 | 32 GB | DDR5-4800 | **18,617** | **104,141** | 5.6x |
 | **System 16** | Intel Core i5-8250U | 16 GB | DDR4-2400 | **15,175** | **29,964** | 2.0x |
+| **System 25** | Intel Core i7-8700T | 16 GB | DDR4-2666 | **11,857** | **27,620** | 2.3x |
 | **System 3** | Intel Pentium N6005 | 16 GB | DDR4-2933 | **11,611** | **25,173** | 2.2x |
 | **System 24** | Intel Core i7-7700HQ | 16 GB | DDR4-2133 | **12,500** | **20,979** | 1.7x |
 | **System 23** | Intel Core i7-2635QM | 8 GB | DDR3-1600 | **12,418** | **22,717** | 1.8x |
@@ -53,6 +54,7 @@ i5-13600       ████████████████████ 18,6
 i5-8250U       ████████████████▌    15,175 MiB/s (82%)
 i7-7700HQ      █████████████▌       12,500 MiB/s (67%)
 i7-2635QM      █████████████▌       12,418 MiB/s (67%)
+i7-8700T       ████████████▌        11,857 MiB/s (64%)
 Pentium N6005  ████████████▌        11,611 MiB/s (62%)
 RK3588S        ████████████▍        11,463 MiB/s (62%)
 M1 (Container) ██████████            9,277 MiB/s (50%)
@@ -76,6 +78,7 @@ RPi Zero W     ░                        41 MiB/s (0.2%)
 i5-13600       ████████████████████ 104,141 MiB/s (100%)
 i5-8250U       ██████                29,964 MiB/s (29%)
 M1 (Container) ██████                29,623 MiB/s (28%)
+i7-8700T       █████▌                27,620 MiB/s (27%)
 Pentium N6005  █████                 25,173 MiB/s (24%)
 i7-2635QM      ████▌                 22,717 MiB/s (22%)
 i7-7700HQ      ████                  20,979 MiB/s (20%)
@@ -102,6 +105,7 @@ RPi Zero W     ░                         52 MiB/s (0.05%)
 |------------|-----------|----------|-------|------|----------------|
 | DDR5-4800 | i5-13600 | Desktop PC | 18.2 GB/s | 101.7 GB/s | ⭐⭐⭐⭐⭐ |
 | DDR4 | i5-8250U | ThinkPad T480 | 14.8 GB/s | 29.3 GB/s | ⭐⭐⭐⭐ |
+| DDR4-2666 | i7-8700T | Dell OptiPlex 7060 | 11.6 GB/s | 27.0 GB/s | ⭐⭐⭐⭐ |
 | DDR4-2933 | Pentium N6005 | Dell Wyse 3000 | 11.3 GB/s | 24.6 GB/s | ⭐⭐⭐⭐ |
 | LPDDR4X | RK3588S | Orange Pi 5 | 11.2 GB/s | 19.0 GB/s | ⭐⭐⭐ |
 | LPDDR4X Unified | Apple M1 | Mac mini (Container) | 9.1 GB/s | 28.9 GB/s | ⭐⭐⭐⭐ (Memory) |

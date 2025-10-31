@@ -2,7 +2,7 @@
 
 [Back to Index](Benchmark-Index) | [Summary](SUMMARY)
 
-This document details the CPU performance benchmarks, including single-threaded and multi-threaded tests, across all 24 systems.
+This document details the CPU performance benchmarks, including single-threaded and multi-threaded tests, across all 25 systems.
 
 ---
 
@@ -33,6 +33,7 @@ docker run --rm pingwinator/sysbench:latest
 | System 6 | Intel Core i3-8100T | 398.65 | 2.51 ms | 24% |
 | System 24 | Intel Core i7-7700HQ | 380.85 | 2.62 ms | 23% |
 | System 23 | Intel Core i7-2635QM | 313.23 | 3.19 ms | 19% |
+| System 25 | Intel Core i7-8700T | 308.33 | 3.24 ms | 19% |
 | System 9 | Cortex-A53 (RPi 3) | 234.15 | 4.26 ms | 14% |
 | System 16 (WSL) | Intel Core i5-8250U (WSL2) | 222.11 | 4.50 ms | 14% |
 | System 21 | Intel Core i5-4590T | 220.87 | 4.53 ms | 13% |
@@ -61,6 +62,7 @@ i5-6500        ██████               422 evt/s   (26%)
 i3-8100T       █████                399 evt/s   (24%)
 i7-7700HQ      █████                381 evt/s   (23%)
 i7-2635QM      ████                 313 evt/s   (19%)
+i7-8700T       ████                 308 evt/s   (19%)
 RPi 3 (A53)    ███                  234 evt/s   (14%)
 i5-8250U (WSL) ███                  222 evt/s   (14%)
 i5-4590T       ███                  221 evt/s   (13%)
@@ -97,6 +99,7 @@ docker run --rm --entrypoint /usr/bin/sysbench pingwinator/sysbench:latest \
 | System 2 | Rockchip RK3588S | 8 | 979.66 | **5,273.76** | 5.4x | 67% |
 | System 10 | Cortex-A76 (RPi 5) | 4 | 1,013.19 | **3,957.99** | 3.9x | 98% |
 | System 3 | Intel Pentium N6005 | 4 | 775.24 | **3,077.02** | 4.0x | 99% |
+| System 25 | Intel Core i7-8700T | 12 | 308.33 | **3,121.84** | 10.1x | 84% |
 | System 16 | Intel Core i5-8250U | 8 | 436.43 | **2,951.56** | 6.8x | 85% |
 | System 24 | Intel Core i7-7700HQ | 8 | 380.85 | **2,655.93** | 7.0x | 87% |
 | System 22 | Intel Pentium J5005 | 4 | 613.56 | **2,306.69** | 3.8x | 94% |
@@ -123,6 +126,7 @@ M1 (Docker)    ████████████████████ 17,6
 M1 (Container) ████████████████     14,726 evt/s (81%)
 RK3588S        ██████               5,274 evt/s  (29%)
 RPi 5 (A76)    ████                 3,958 evt/s  (22%)
+i7-8700T       ███                  3,122 evt/s  (17%)
 Pentium N6005  ████                 3,077 evt/s  (17%)
 i5-8250U       ███                  2,952 evt/s  (16%)
 i7-7700HQ      ███                  2,656 evt/s  (15%)
