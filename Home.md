@@ -10,6 +10,7 @@ Welcome to the comprehensive benchmark results for the `pingwinator/sysbench:lat
 - **[Memory Benchmarks](MEMORY_BENCHMARKS)** - Memory type comparison and performance
 - **[I/O Benchmarks](IO_BENCHMARKS)** - Storage performance results
 - **[32-bit Analysis](32BIT_ANALYSIS)** - 32-bit vs 64-bit performance comparison
+- **[Kubernetes Cluster Benchmark](Kubernetes-Cluster-Benchmark)** - K3s 6-node cluster aggregate performance
 - **[Testing Guide](Testing-Guide)** - How to test and collect benchmark results
 
 ## 🖥️ Tested Systems

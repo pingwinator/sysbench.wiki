@@ -11,6 +11,7 @@ All tests were conducted on real hardware running various operating systems. See
 - [**Memory Benchmarks**](MEMORY_BENCHMARKS)
 - [**I/O Benchmarks**](IO_BENCHMARKS)
 - [**32-bit vs 64-bit Analysis**](32BIT_ANALYSIS)
+- [**Kubernetes Cluster Benchmark**](Kubernetes-Cluster-Benchmark)
 - [**Detailed System Analysis**](#detailed-system-analysis)
 
 ---
