@@ -2,7 +2,7 @@
 
 [Back to Index](Benchmark-Index) | [Summary](SUMMARY)
 
-This document details the CPU performance benchmarks, including single-threaded and multi-threaded tests, across all 25 systems.
+This document details the CPU performance benchmarks, including single-threaded and multi-threaded tests, across all 26 systems.
 
 ---
 
@@ -34,6 +34,7 @@ docker run --rm pingwinator/sysbench:latest
 | System 24 | Intel Core i7-7700HQ | 380.85 | 2.62 ms | 23% |
 | System 23 | Intel Core i7-2635QM | 313.23 | 3.19 ms | 19% |
 | System 25 | Intel Core i7-8700T | 308.33 | 3.24 ms | 19% |
+| System 26 | Intel N100 | 279.16 | 3.58 ms | 17% |
 | System 9 | Cortex-A53 (RPi 3) | 234.15 | 4.26 ms | 14% |
 | System 16 (WSL) | Intel Core i5-8250U (WSL2) | 222.11 | 4.50 ms | 14% |
 | System 21 | Intel Core i5-4590T | 220.87 | 4.53 ms | 13% |
@@ -63,6 +64,7 @@ i3-8100T       █████                399 evt/s   (24%)
 i7-7700HQ      █████                381 evt/s   (23%)
 i7-2635QM      ████                 313 evt/s   (19%)
 i7-8700T       ████                 308 evt/s   (19%)
+N100           ███▌                 279 evt/s   (17%)
 RPi 3 (A53)    ███                  234 evt/s   (14%)
 i5-8250U (WSL) ███                  222 evt/s   (14%)
 i5-4590T       ███                  221 evt/s   (13%)
@@ -114,6 +116,7 @@ docker run --rm --entrypoint /usr/bin/sysbench pingwinator/sysbench:latest \
 | System 12 | Intel Celeron J4025 | 2 | 642.11 | **1,230.64** | 1.9x | 96% |
 | System 21 | Intel Core i5-4590T | 4 | 220.87 | **879.14** | 4.0x | 99% |
 | System 19 | Intel Celeron J4105 | 4 | 213.51 | **822.24** | 3.9x | 96% |
+| System 26 | Intel N100 | 4 | 279.16 | **926.65** | 3.3x | 83% |
 | System 18 | Intel Celeron J3355 | 2 | 467.41 | **836.37** | 1.8x | 90% |
 | System 5 | Intel Celeron 1007U | 2 | 161.32 | **290.40** | 1.8x | 90% |
 | System 13 | Intel Celeron J1800 | 2 | 153.20 | **163.05** | 1.1x | 53% |
@@ -134,6 +137,7 @@ Pentium J5005  ███                  2,307 evt/s  (13%)
 RPi 4 (A72)    ███                  2,079 evt/s  (11%)
 i7-2635QM      ██                   1,832 evt/s  (10%)
 i3-8100T       ██                   1,590 evt/s  (9%)
+N100           █                    927 evt/s    (5%)
 Celeron J3355  █                    836 evt/s    (5%)
 RPi 3 (A53)    █                    808 evt/s    (4%)
 RISC-V U74     █                    790 evt/s    (4%)

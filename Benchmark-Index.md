@@ -1,6 +1,6 @@
 # Sysbench Multi-Architecture Benchmark Results
 
-This document contains comprehensive benchmark results for the `pingwinator/sysbench:latest` Docker image tested across 25 different systems spanning five architectures: x86_64, ARM64, ARMv6, and RISC-V 64-bit.
+This document contains comprehensive benchmark results for the `pingwinator/sysbench:latest` Docker image tested across 26 different systems spanning five architectures: x86_64, ARM64, ARMv6, and RISC-V 64-bit.
 
 All tests were conducted on real hardware running various operating systems. See [Test Methodology](#test-methodology) for more details.
 
@@ -45,6 +45,7 @@ All tests were conducted on real hardware running various operating systems. See
 | **System 23** | Apple Mac mini Server (Mid 2011) | Intel Core i7-2635QM (Sandy Bridge) | x86_64 | 4/8 | 2900 MHz | L3: 6 MB | 8 GB | DDR3-1600 |
 | **System 24** | Apple MacBook Pro 15" (Mid 2017) | Intel Core i7-7700HQ (Kaby Lake) | x86_64 | 4/8 | 3800 MHz | L3: 6 MB | 16 GB | DDR4-2133 |
 | **System 25** | Dell OptiPlex 7060 Micro | Intel Core i7-8700T (Coffee Lake) | x86_64 | 6/12 | 4000 MHz | L3: 12 MB | 16 GB | DDR4-2666 |
+| **System 26** | ASRock N100DC-ITX | Intel N100 (Alder Lake-N) | x86_64 | 4/4 | 3400 MHz | L3: 6 MB | 8 GB | DDR4 |
 
 ---
 
@@ -124,6 +125,7 @@ Click on a system below for a detailed performance analysis, including CPU, memo
 - [System 23: Intel Core i7-2635QM](./systems/system-23-i7-2635qm.md)
 - [System 24: Intel Core i7-7700HQ](./systems/system-24-i7-7700hq.md)
 - [System 25: Intel Core i7-8700T](./systems/system-25-i7-8700t.md)
+- [System 26: Intel N100](./systems/system-26-n100.md)
 
 ### ARM64 Systems
 - [System 2: Rockchip RK3588S](./systems/system-02-rk3588s.md)

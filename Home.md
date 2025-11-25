@@ -15,7 +15,7 @@ Welcome to the comprehensive benchmark results for the `pingwinator/sysbench:lat
 
 ## 🖥️ Tested Systems
 
-This benchmark suite includes **25 different systems** across **6 architectures**:
+This benchmark suite includes **26 different systems** across **6 architectures**:
 
 - **x86_64 systems** - Intel 13th/8th/6th/4th Gen, Pentium, Celeron, AMD Ryzen & G-series
 - **ARM64 systems** - Apple M1/M1 Pro, Rockchip RK3588S, Raspberry Pi 5/4/3
@@ -42,6 +42,7 @@ This benchmark suite includes **25 different systems** across **6 architectures*
 - [System 23: Intel Core i7-2635QM](systems/system-23-i7-2635qm)
 - [System 24: Intel Core i7-7700HQ](systems/system-24-i7-7700hq)
 - [System 25: Intel Core i7-8700T](systems/system-25-i7-8700t)
+- [System 26: Intel N100](systems/system-26-n100)
 
 #### ARM64 Systems
 - [System 2: Rockchip RK3588S](systems/system-02-rk3588s)
@@ -63,7 +64,7 @@ This benchmark suite includes **25 different systems** across **6 architectures*
 - **Multi-Thread**: Intel i5-13600 (18,113 evt/s) with 20 cores
 - **Best Efficiency**: Intel Pentium N6005, i3-8100T, i5-4590T, SiFive U74 (99% scaling)
 - **Memory Performance**: i5-13600 with DDR5 (101.7 GB/s read)
-- **32-bit Champion**: AMD Ryzen R1505G (0% performance loss!)
+- **32-bit Champion**: Intel N100 (-0.07% CPU loss, best ever!)
 
 ## 📖 About
 

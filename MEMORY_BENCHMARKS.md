@@ -2,7 +2,7 @@
 
 [Back to Index](Benchmark-Index) | [Summary](SUMMARY)
 
-This document details the memory performance benchmarks, including read and write throughput, across all 25 systems.
+This document details the memory performance benchmarks, including read and write throughput, across all 26 systems.
 
 ---
 
@@ -34,8 +34,9 @@ docker run --rm --entrypoint /usr/bin/sysbench pingwinator/sysbench:latest \
 | **System 15** | Apple M1 (Docker) | 8 GB | LPDDR4X (Unified) | **6,682** | **19,804** | 3.0x |
 | **System 2** | Rockchip RK3588S | 16 GB | LPDDR4X/5 | **11,463** | **19,457** | 1.7x |
 | **System 10** | Cortex-A76 (RPi 5) | 8 GB | LPDDR4X | **8,351** | **15,609** | 1.9x |
-| **System 8** | Cortex-A72 (RPi 4) | 4 GB | LPDDR4 | **6,313** | **7,177** | 1.1x |
+| **System 26** | Intel N100 | 8 GB | DDR4 | **7,279** | **8,949** | 1.2x |
 | **System 12** | Intel Celeron J4025 | 10 GB | DDR4-2666 | **7,011** | **12,548** | 1.8x |
+| **System 8** | Cortex-A72 (RPi 4) | 4 GB | LPDDR4 | **6,313** | **7,177** | 1.1x |
 | **System 11** | AMD Ryzen R1505G | 6 GB | DDR4-2400 | **4,249** | **7,140** | 1.7x |
 | **System 22** | Intel Pentium J5005 | 16 GB | DDR4-2400 | **4,145** | **N/A** | N/A |
 | **System 9** | Cortex-A53 (RPi 3) | 1 GB | LPDDR2 | **3,354** | **4,026** | 1.2x |
@@ -59,6 +60,7 @@ Pentium N6005  ████████████▌        11,611 MiB/s (62%)
 RK3588S        ████████████▍        11,463 MiB/s (62%)
 M1 (Container) ██████████            9,277 MiB/s (50%)
 RPi 5 (A76)    █████████             8,351 MiB/s (45%)
+N100           ████████              7,279 MiB/s (39%)
 Celeron J4025  ████████              7,011 MiB/s (38%)
 M1 (Docker)    ███████▌              6,682 MiB/s (36%)
 RPi 4 (A72)    ███████               6,313 MiB/s (34%)
@@ -86,6 +88,7 @@ M1 (Docker)    ████                  19,804 MiB/s (19%)
 RK3588S        ████                  19,457 MiB/s (19%)
 RPi 5 (A76)    ███                   15,609 MiB/s (15%)
 Celeron J4025  ███                   12,548 MiB/s (12%)
+N100           ██                     8,949 MiB/s (9%)
 RPi 4 (A72)    ██                     7,177 MiB/s (7%)
 Ryzen R1505G   ██                     7,140 MiB/s (7%)
 Celeron J3355  █                      5,441 MiB/s (5%)
@@ -112,6 +115,7 @@ RPi Zero W     ░                         52 MiB/s (0.05%)
 | LPDDR4X Unified | Apple M1 | Mac mini (Docker) | 6.5 GB/s | 19.3 GB/s | ⭐⭐⭐ (Memory) |
 | LPDDR4X | Cortex-A76 | Raspberry Pi 5 | 8.2 GB/s | 15.2 GB/s | ⭐⭐⭐ |
 | DDR4 | i3-8100T | ThinkCentre M720q | 7.6 GB/s | 24.5 GB/s | ⭐⭐⭐⭐ |
+| DDR4 | N100 | ASRock N100DC-ITX | 7.1 GB/s | 8.7 GB/s | ⭐⭐⭐ |
 | DDR4-2666 | Celeron J4025 | Synology DS220+ | 6.8 GB/s | 12.3 GB/s | ⭐⭐⭐ |
 | LPDDR4 | Cortex-A72 | Raspberry Pi 4 | 6.2 GB/s | 7.0 GB/s | ⭐⭐⭐ |
 | DDR4-2400 | Ryzen R1505G | HP t640 | 4.1 GB/s | 7.0 GB/s | ⭐⭐ |
