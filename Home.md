@@ -15,10 +15,10 @@ Welcome to the comprehensive benchmark results for the `pingwinator/sysbench:lat
 
 ## 🖥️ Tested Systems
 
-This benchmark suite includes **26 different systems** across **6 architectures**:
+This benchmark suite includes **27 different systems** across **6 architectures**:
 
 - **x86_64 systems** - Intel 13th/8th/6th/4th Gen, Pentium, Celeron, AMD Ryzen & G-series
-- **ARM64 systems** - Apple M1/M1 Pro, Rockchip RK3588S, Raspberry Pi 5/4/3
+- **ARM64 systems** - Apple M1/M1 Pro, Rockchip RK3588/RK3588S, Raspberry Pi 5/4/3
 - **ARMv6 systems** - Raspberry Pi Zero W
 - **RISC-V systems** - SiFive U74-MC (VisionFive 2)
 
@@ -51,6 +51,7 @@ This benchmark suite includes **26 different systems** across **6 architectures*
 - [System 10: Raspberry Pi 5 Model B](systems/system-10-rpi5)
 - [System 15: Apple M1](systems/system-15-apple-m1)
 - [System 17: Apple M1 Pro](systems/system-17-apple-m1-pro)
+- [System 27: Rockchip RK3588](systems/system-27-rk3588)
 
 #### ARMv6 Systems
 - [System 7: Raspberry Pi Zero W](systems/system-07-rpi-zero-w)

@@ -2,7 +2,7 @@
 
 [Back to Index](Benchmark-Index) | [Summary](SUMMARY)
 
-This document details the CPU performance benchmarks, including single-threaded and multi-threaded tests, across all 26 systems.
+This document details the CPU performance benchmarks, including single-threaded and multi-threaded tests, across all 27 systems.
 
 ---
 
@@ -22,6 +22,7 @@ docker run --rm pingwinator/sysbench:latest
 | System 17 | Apple M1 Pro | **3,973.06** | 0.25 ms | 242% |
 | System 1 | Intel Core i5-13600 | **1,641.95** | 0.61 ms | 100% (Fastest x86) |
 | System 10 | Cortex-A76 (RPi 5) | 1,013.19 | 0.99 ms | 62% |
+| System 27 | Rockchip RK3588 | 981.50 | 1.02 ms | 60% |
 | System 2 | Rockchip RK3588S | 979.66 | 1.02 ms | 60% |
 | System 3 | Intel Pentium N6005 | 775.24 | 1.29 ms | 47% |
 | System 12 | Intel Celeron J4025 | 642.11 | 1.56 ms | 39% |
@@ -52,6 +53,7 @@ Apple M1       █████████████████████�
 Apple M1 Pro   ███████████████████████████████████████████████▌ 3,973 evt/s (242%)
 i5-13600       ████████████████████ 1,642 evt/s (100%)
 RPi 5 (A76)    ████████████▌        1,013 evt/s (62%)
+RK3588         ████████████         982 evt/s   (60%)
 RK3588S        ████████████         980 evt/s   (60%)
 Pentium N6005  █████████            775 evt/s   (47%)
 Celeron J4025  ████████             642 evt/s   (39%)
@@ -99,6 +101,7 @@ docker run --rm --entrypoint /usr/bin/sysbench pingwinator/sysbench:latest \
 | System 15 | Apple M1 | 8 | 4,046.19 | **14,725.96** | 3.6x | 45% (Apple Container) |
 | System 1 | Intel Core i5-13600 | 20 | 1,641.95 | **18,113.55** | 11.0x | 55% |
 | System 2 | Rockchip RK3588S | 8 | 979.66 | **5,273.76** | 5.4x | 67% |
+| System 27 | Rockchip RK3588 | 8 | 981.50 | **5,268.72** | 5.4x | 67% |
 | System 10 | Cortex-A76 (RPi 5) | 4 | 1,013.19 | **3,957.99** | 3.9x | 98% |
 | System 3 | Intel Pentium N6005 | 4 | 775.24 | **3,077.02** | 4.0x | 99% |
 | System 25 | Intel Core i7-8700T | 12 | 308.33 | **3,121.84** | 10.1x | 84% |
@@ -128,6 +131,7 @@ i5-13600       ████████████████████ 18,1
 M1 (Docker)    ████████████████████ 17,651 evt/s (97% - Fastest per-core!)
 M1 (Container) ████████████████     14,726 evt/s (81%)
 RK3588S        ██████               5,274 evt/s  (29%)
+RK3588         ██████               5,269 evt/s  (29%)
 RPi 5 (A76)    ████                 3,958 evt/s  (22%)
 i7-8700T       ███                  3,122 evt/s  (17%)
 Pentium N6005  ████                 3,077 evt/s  (17%)
@@ -171,6 +175,7 @@ Simple homogeneous architectures with identical cores achieve excellent scaling.
 
 #### Good Scaling (67%):
 - **Rockchip RK3588S**: 5.4x speedup on 8 threads = 67% efficiency
+- **Rockchip RK3588**: 5.4x speedup on 8 threads = 67% efficiency
 
 The big.LITTLE architecture loses efficiency due to different core performance (4×A76 fast + 4×A55 slow).
 

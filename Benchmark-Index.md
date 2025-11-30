@@ -1,6 +1,6 @@
 # Sysbench Multi-Architecture Benchmark Results
 
-This document contains comprehensive benchmark results for the `pingwinator/sysbench:latest` Docker image tested across 26 different systems spanning five architectures: x86_64, ARM64, ARMv6, and RISC-V 64-bit.
+This document contains comprehensive benchmark results for the `pingwinator/sysbench:latest` Docker image tested across 27 different systems spanning five architectures: x86_64, ARM64, ARMv6, and RISC-V 64-bit.
 
 All tests were conducted on real hardware running various operating systems. See [Test Methodology](#test-methodology) for more details.
 
@@ -46,6 +46,7 @@ All tests were conducted on real hardware running various operating systems. See
 | **System 24** | Apple MacBook Pro 15" (Mid 2017) | Intel Core i7-7700HQ (Kaby Lake) | x86_64 | 4/8 | 3800 MHz | L3: 6 MB | 16 GB | DDR4-2133 |
 | **System 25** | Dell OptiPlex 7060 Micro | Intel Core i7-8700T (Coffee Lake) | x86_64 | 6/12 | 4000 MHz | L3: 12 MB | 16 GB | DDR4-2666 |
 | **System 26** | ASRock N100DC-ITX | Intel N100 (Alder Lake-N) | x86_64 | 4/4 | 3400 MHz | L3: 6 MB | 8 GB | DDR4 |
+| **System 27** | Firefly ITX-3588J HDMI | Rockchip RK3588 | ARM64 | 8 (4×A76+4×A55) | 2304 MHz | L3: 3 MB | 16 GB | LPDDR4X |
 
 ---
 
@@ -134,6 +135,7 @@ Click on a system below for a detailed performance analysis, including CPU, memo
 - [System 10: Raspberry Pi 5 Model B](./systems/system-10-rpi5.md)
 - [System 15: Apple M1](./systems/system-15-apple-m1.md)
 - [System 17: Apple M1 Pro](./systems/system-17-apple-m1-pro.md)
+- [System 27: Rockchip RK3588](./systems/system-27-rk3588.md)
 
 ### ARMv6 Systems
 - [System 7: Raspberry Pi Zero W](./systems/system-07-rpi-zero-w.md)

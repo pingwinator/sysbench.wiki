@@ -43,6 +43,8 @@ docker run --rm --platform linux/386 --entrypoint /bin/bash \
 | System 1 | i5-13600 | **32-bit** | 409.28 | 5,723.67 | 14.0x | **-75% / -68%** |
 | System 2 | RK3588S | **64-bit** | **979.66** | **5,273.76** | 5.4x | - |
 | System 2 | RK3588S | **32-bit** | 58.92 | 362.49 | 6.2x | **-94% / -93%** |
+| System 27 | RK3588 | **64-bit** | **981.50** | **5,268.72** | 5.4x | - |
+| System 27 | RK3588 | **32-bit** | 61.08 | 363.12 | 5.9x | **-94% / -93%** |
 | System 3 | Pentium N6005 | **64-bit** | **775.24** | **3,077.02** | 4.0x | - |
 | System 3 | Pentium N6005 | **32-bit** | 268.34 | 1,064.23 | 4.0x | **-65% / -65%** |
 | System 6 | i3-8100T | **64-bit** | **398.65** | **1,590.39** | 4.0x | - |
@@ -86,6 +88,8 @@ docker run --rm --platform linux/386 --entrypoint /bin/bash \
 | System 1 | i5-13600 | **32-bit** | 16,001 | 41,990 | 2.6x | **-14% / -60%** |
 | System 2 | RK3588S | **64-bit** | **11,463** | **19,457** | 1.7x | - |
 | System 2 | RK3588S | **32-bit** | 3,532 | 4,006 | 1.1x | **-69% / -79%** |
+| System 27 | RK3588 | **64-bit** | **11,605** | **19,237** | 1.7x | - |
+| System 27 | RK3588 | **32-bit** | 3,108 | 3,526 | 1.1x | **-73% / -82%** |
 | System 3 | Pentium N6005 | **64-bit** | **11,611** | **25,173** | 2.2x | - |
 | System 3 | Pentium N6005 | **32-bit** | 7,524 | 9,661 | 1.3x | **-35% / -62%** |
 | System 6 | i3-8100T | **64-bit** | **7,824** | **25,138** | 3.2x | - |
@@ -118,6 +122,7 @@ docker run --rm --platform linux/386 --entrypoint /bin/bash \
 ### CPU Performance Loss (64-bit → 32-bit)
 ```
 RK3588S (ARM)  ████████████████████▌ -94% single / -93% multi 🔥
+RK3588 (ARM)   ████████████████████▌ -94% single / -93% multi 🔥
 RPi 5 (ARM)    ████████████████████▌ -94% single / -94% multi 🔥
 i5-13600       ████████████████████ -75% single / -68% multi
 Pentium N6005  ████████████████▌    -65% single / -65% multi
@@ -140,6 +145,7 @@ Ryzen R1505G   ░                    0% single / 0% multi ⭐
 ### Memory Performance Loss (64-bit → 32-bit)
 ```
 RPi 5 (ARM)    ███████████████████████████ -82% write / -89% read 🔥🔥
+RK3588 (ARM)   ██████████████████████████▌ -73% write / -82% read 🔥🔥
 RK3588S (ARM)  ████████████████████████▌ -69% write / -79% read 🔥
 Pentium N6005  ████████████████████▌    -35% write / -62% read
 i5-13600       ████████████████████████ -14% write / -60% read
@@ -160,7 +166,7 @@ Ryzen R1505G   ░                        +1% write / 0% read ⭐
 ## Key Findings & Recommendations
 
 ### 1. ARM 32-bit is Catastrophically Slow
-- **Raspberry Pi 5 (Cortex-A76)** and **Orange Pi 5 (RK3588S)** both suffer a **~94% CPU performance loss** and up to **89% memory read loss**.
+- **Raspberry Pi 5 (Cortex-A76)**, **Orange Pi 5 (RK3588S)**, and **Firefly ITX-3588J (RK3588)** all suffer a **~94% CPU performance loss** and up to **89% memory read loss**.
 - This makes ARMv7 (32-bit) mode essentially unusable on modern ARM64 SoCs, which are heavily optimized for the 64-bit instruction set.
 
 ### 2. Modern x86 CPUs Lose More in 32-bit Mode
@@ -187,7 +193,7 @@ Ryzen R1505G   ░                        +1% write / 0% read ⭐
 ### Practical Recommendations
 
 - **❌ AVOID 32-bit on**:
-  - Modern ARM64 systems (RPi 5, Orange Pi 5).
+  - Modern ARM64 systems (RPi 5, Orange Pi 5, Firefly ITX-3588J).
   - High-performance, modern Intel CPUs (i5-13600).
 
 - **✅ PERFECT for 32-bit**:
